@@ -1,0 +1,99 @@
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background: linear-gradient(to right, #eef2f3, #8e9eab);
+margin: 0;
+padding: 30px;
+}
+
+/* Page Heading */
+h2 {
+text-align: center;
+color: #2d3436;
+margin-bottom: 40px;
+font-size: 28px;
+}
+
+/* Table Container */
+.table-container {
+max-width: 1000px;
+margin: 0 auto;
+background: #ffffff;
+border-radius: 16px;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+overflow-x: auto;
+padding: 20px;
+}
+
+/* Table Base Style */
+table {
+width: 100%;
+border-collapse: collapse;
+border-radius: 16px;
+overflow: hidden;
+}
+
+/* Header Row Styling */
+thead {
+background: linear-gradient(to right, #1d2671, #c33764);
+color: white;
+}
+
+thead th {
+padding: 16px 20px;
+font-size: 16px;
+font-weight: 600;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+
+/* Table Data Cells */
+td {
+padding: 14px 20px;
+font-size: 15px;
+color: #2f3640;
+border-bottom: 1px solid #f1f1f1;
+transition: background 0.3s ease;
+}
+
+/* Zebra Striping */
+tbody tr:nth-child(even) {
+background-color: #f8f8f8;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+background-color: #f1f9ff;
+cursor: pointer;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+table, thead, tbody, th, td, tr {
+display: block;
+}
+
+thead tr {
+display: none;
+}
+
+td {
+position: relative;
+padding-left: 50%;
+text-align: right;
+}
+
+td::before {
+content: attr(data-label);
+position: absolute;
+left: 20px;
+width: 50%;
+padding-right: 10px;
+font-weight: bold;
+text-align: left;
+color: #34495e;
+}
+
+.table-container {
+padding: 10px;
+}
+}
